@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.simon-ai-labs/filing-service-api",
+  "title": "German Tax Filing Service",
+  "description": "MCP server for German tax compliance workflows using ELSTER, including filing validation, PDF previews, and filing operations.",
+  "repository": {
+    "url": "https://github.com/simon-ai-labs/mcp-servers",
+    "source": "github",
+    "subfolder": "filing-service-api"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://filing-service-api.simon-ai-enterprise.de/mcp"
+    }
+  ]
+}
