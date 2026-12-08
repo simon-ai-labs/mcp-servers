@@ -6,7 +6,7 @@ The German Tax Filing Service provides an MCP interface for German tax complianc
 - **Transport:** Streamable HTTP
 - **Endpoint:** <https://filing-service-api.simon-ai-enterprise.de/mcp>
 - **Authentication:** Required `X-API-Key` header. Obtain a key through the [SIMON AI LABS customer portal](https://www.simon-ai-enterprise.de/portal).
-- **Implementation:** Maintained in the private [`filing-service-api`](https://github.com/simon-ai-labs/filing-service-api) repository.
+
 
 The MCP server exposes tools for discovering filing routes, retrieving contracts and templates, validating filings, generating previews, decoding documents, simulating or submitting filings, fetching filing status and downloading result documents.
 
