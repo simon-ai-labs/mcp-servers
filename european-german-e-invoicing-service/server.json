@@ -2,17 +2,35 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.simon-ai-labs/invoice-service-api",
   "title": "European & German E-Invoicing Service",
-  "description": "MCP server for validating, reading, generating, converting, and rendering European and German electronic invoices, including XRechnung and ZUGFeRD/Factur-X.",
+  "description": "Validate, read, generate, convert and render XRechnung, ZUGFeRD/Factur-X and Peppol e-invoices.",
+  "version": "1.0.3",
   "repository": {
     "url": "https://github.com/simon-ai-labs/mcp-servers",
     "source": "github",
     "subfolder": "european-german-e-invoicing-service"
   },
-  "version": "1.0.0",
+  "websiteUrl": "https://www.simon-ai-enterprise.de/labs.html",
+  "icons": [
+    {
+      "src": "https://invoice-service-api.simon-ai-enterprise.de/brand/simon-ai-labs.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "236x278"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://invoice-service-api.simon-ai-enterprise.de/mcp"
+      "url": "https://invoice-service-api.simon-ai-enterprise.de/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "API key from the SIMON AI LABS customer portal (https://www.simon-ai-enterprise.de/portal). Requires a subscription through Google Cloud Marketplace.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
     }
   ]
 }
