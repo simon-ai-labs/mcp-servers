@@ -2,17 +2,35 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.simon-ai-labs/filing-service-api",
   "title": "German Tax Filing Service",
-  "description": "MCP server for German tax compliance workflows using ELSTER, including filing validation, PDF previews, and filing operations.",
+  "description": "Tax compliance for accounting: validate, preview and file German VAT and payroll returns to ELSTER.",
+  "version": "1.0.2",
   "repository": {
     "url": "https://github.com/simon-ai-labs/mcp-servers",
     "source": "github",
     "subfolder": "german-tax-filing-service"
   },
-  "version": "1.0.0",
+  "websiteUrl": "https://www.simon-ai-enterprise.de/labs.html",
+  "icons": [
+    {
+      "src": "https://filing-service-api.simon-ai-enterprise.de/brand/simon-ai-labs.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "236x278"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://filing-service-api.simon-ai-enterprise.de/mcp"
+      "url": "https://filing-service-api.simon-ai-enterprise.de/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "API key from the SIMON AI LABS customer portal (https://www.simon-ai-enterprise.de/portal). Requires a subscription through Google Cloud Marketplace.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
     }
   ]
 }
