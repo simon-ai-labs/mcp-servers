@@ -2,17 +2,35 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.simon-ai-labs/minimum-tax-api",
   "title": "Pillar Two & CbC Reporting Service",
-  "description": "MCP server for reading, generating, and validating OECD GloBE Information Return (GIR) and Country-by-Country Reporting (CbCR) XML documents.",
+  "description": "Generate, read and validate OECD Pillar Two GIR XML (EU-27 packs) and OECD CbC XML reports.",
+  "version": "4.0.1",
   "repository": {
     "url": "https://github.com/simon-ai-labs/mcp-servers",
     "source": "github",
     "subfolder": "pillar-two-cbc-reporting-service"
   },
-  "version": "1.0.0",
+  "websiteUrl": "https://www.simon-ai-enterprise.de/labs.html",
+  "icons": [
+    {
+      "src": "https://minimum-tax-service-api.simon-ai-enterprise.de/brand/simon-ai-labs.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "236x278"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://minimum-tax-service-api.simon-ai-enterprise.de/mcp"
+      "url": "https://minimum-tax-service-api.simon-ai-enterprise.de/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "API key from the SIMON AI LABS customer portal (https://www.simon-ai-enterprise.de/portal). Requires a subscription through Google Cloud Marketplace.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
     }
   ]
 }
